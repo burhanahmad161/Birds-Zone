@@ -173,7 +173,7 @@ export default function CategoryPage() {
                         {birds.map((bird) => (
                             <div
                                 key={bird.id}
-                                onClick={() => router.push(`/bird/${bird.id}`)}
+                                // onClick={() => router.push(`/bird/${bird.id}`)}
                                 className="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 cursor-pointer overflow-hidden group border border-gray-100"
                             >
                                 <div className="relative h-64 bg-gray-100">
